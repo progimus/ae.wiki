@@ -1,5 +1,3 @@
-# Documentacion MongoDB para un Monobo
-
 ## Cambiar de base de datos o crearla
 
 ```

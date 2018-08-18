@@ -112,10 +112,6 @@ db.questions.remove({
 })
 ```
 
-## Funciones interesantes
-
-Estas funciones se pueden utilizar en 
-
 ### limit(): Limita el numero de resultados
 
 **Ejemplo:** Mostrar los 10 primeros resultados
